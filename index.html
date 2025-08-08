@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Nếu có một cơ hội thì có chọn quay lại, bất chấp tất cả mọi thứ và cho nhau 1 cơ hội, không biết đến đâu nhưng có thể còn cho nhau cơ hội được không ?</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 100px;
+      background-color: #f2f2f2;
+    }
+    h1 {
+      font-size: 2em;
+    }
+    .button {
+      font-size: 1.2em;
+      padding: 10px 30px;
+      margin: 20px;
+      cursor: pointer;
+      border: none;
+      border-radius: 8px;
+    }
+    .yes {
+      background-color: #4CAF50;
+      color: white;
+    }
+    .no {
+      background-color: #f44336;
+      color: white;
+    }
+    #response {
+      margin-top: 40px;
+      font-size: 1.4em;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <h1>Đồng ý không?</h1>
+  <button class="button yes" onclick="showMessage(true)">Có</button>
+  <button class="button no" onclick="showMessage(false)">Không</button>
+
+  <div id="response"></div>
+
+  <script>
+    function showMessage(agreed) {
+      const response = document.getElementById('response');
+      if (agreed) {
+        response.textContent = 'Cảm ơn vì đã chọn có nhé, yêu yêu 💖';
+      } else {
+        response.textContent = 'Không sao đâu, vẫn cố chấp như vậy thôi 😌';
+      }
+    }
+  </script>
+</body>
+</html>
